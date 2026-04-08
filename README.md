@@ -2,7 +2,7 @@
 
 This repository documents practical methods to estimate [rolling shutter](https://en.wikipedia.org/wiki/Rolling_shutter) readout times.
 
-Software such as [ODM](https://github.com/OpenDroneMap/ODM) can compensate for the rolling shutter effect when a set of photos is captured in motion, but knowledge of the sensor readout time is necessary to perform this correction.
+Software such as [ODM](https://github.com/WebODM/ODM) can compensate for the rolling shutter effect when a set of photos is captured in motion, but knowledge of the sensor readout time is necessary to perform this correction.
 
 We present below an inexpensive method to build a reader device using an Arduino:
 
@@ -30,7 +30,7 @@ Most of these items can be found on eBay, or electronics retailers like Sparkfun
 
 You can upload the following code to the Arduino board and change the `ledPin` variable if needed. Choose a digital output pin:
 
- - [blink.ino](https://github.com/OpenDroneMap/RSCalibration/blob/main/blink.ino)
+ - [blink.ino](https://github.com/WebODMRSCalibration/blob/main/blink.ino)
 
 ## Procedure
 
@@ -58,7 +58,7 @@ You will only need to connect your RP2040 board to your computer for programming
 ### Code
 
 You can upload the following MicroPython code to the RP2040-compatible board using Thonny:  
- - [main.py](https://github.com/OpenDroneMap/RSCalibration/blob/main/main.py)
+ - [main.py](https://github.com/WebODM/RSCalibration/blob/main/main.py)
 
 ```python
 from machine import Pin, Timer
@@ -84,4 +84,4 @@ timer.init(freq=1000, mode=Timer.PERIODIC, callback=blink)
 
 ## Contribute to ODM
 
-You can use the form at https://opendronemap.github.io/RSCalibration/ to contribute to [ODM's database of rolling shutter readout times](https://github.com/OpenDroneMap/ODM/blob/master/opendm/rollingshutter.py).
+You can use the form at https://opendronemap.github.io/RSCalibration/ to contribute to [ODM's database of rolling shutter readout times](https://github.com/WebODM/ODM/blob/master/opendm/rollingshutter.py).
