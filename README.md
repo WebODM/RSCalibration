@@ -2,7 +2,7 @@
 
 This repository documents practical methods to estimate [rolling shutter](https://en.wikipedia.org/wiki/Rolling_shutter) readout times.
 
-Software such as [ODM](https://github.com/WebODM/ODM) can compensate for the rolling shutter effect when a set of photos is captured in motion, but knowledge of the sensor readout time is necessary to perform this correction.
+Software such as [ODX](https://github.com/WebODM/ODX) can compensate for the rolling shutter effect when a set of photos is captured in motion, but knowledge of the sensor readout time is necessary to perform this correction.
 
 We present below an inexpensive method to build a reader device using an Arduino:
 
@@ -82,6 +82,6 @@ timer.init(freq=1000, mode=Timer.PERIODIC, callback=blink)
 
 1. Same data collection procedure as above
 
-## Contribute to ODM
+## Contribute to ODX
 
-You can use the form at https://opendronemap.github.io/RSCalibration/ to contribute to [ODM's database of rolling shutter readout times](https://github.com/WebODM/ODM/blob/master/opendm/rollingshutter.py).
+You can use the form at https://webodm.github.io/RSCalibration/ to contribute to [ODX's database of rolling shutter readout times](https://github.com/WebODM/ODX/blob/master/opendm/rollingshutter.py).
