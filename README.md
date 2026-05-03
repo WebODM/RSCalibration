@@ -85,3 +85,5 @@ timer.init(freq=1000, mode=Timer.PERIODIC, callback=blink)
 ## Contribute to ODX
 
 You can use the form at https://webodm.github.io/RSCalibration/ to contribute to [ODX's database of rolling shutter readout times](https://github.com/WebODM/ODX/blob/master/opendm/rollingshutter.py).
+
+Thank you for your help! ❤
