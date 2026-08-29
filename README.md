@@ -10,7 +10,7 @@ We present below an inexpensive method to build a reader device using an Arduino
 
 ![image](https://user-images.githubusercontent.com/1951843/174392415-d2aee736-ed5a-4c93-83ca-0ac3eb5f9425.png)
 
-The idea is to blink an LED at ~2khz, capture a photo using a fast shutter speed and count the number of lines in the result. Each line will represent ~1ms of time, thus the total readout time will be close to: `number of lines ~= readout time (ms)`.
+The idea is to blink an LED at ~500Hz, capture a photo using a fast shutter speed and count the number of lines in the result. Each light and each dark line will represent ~1ms of time, thus the total readout time will be close to: `number of light + dark lines ~= readout time (ms)`.
 
 ## Required hardware
 
